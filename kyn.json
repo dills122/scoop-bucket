@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dills122/kyn/releases/download/v0.1.1/kyn_0.1.1_windows_amd64.zip",
+            "bin": [
+                "kyn.exe"
+            ],
+            "hash": "256e7355a738a720754b729cc98728f344f6fda798fdfb2cd7a8be429b75c89b"
+        },
+        "arm64": {
+            "url": "https://github.com/dills122/kyn/releases/download/v0.1.1/kyn_0.1.1_windows_arm64.zip",
+            "bin": [
+                "kyn.exe"
+            ],
+            "hash": "13d9acce4bd536bf719a320ef711a0a019cb72b27576c3c8c01f9869a7e284a0"
+        }
+    },
+    "homepage": "https://github.com/dills122/kyn",
+    "license": "MIT",
+    "description": "Stateless CLI for enforcing related-file change policy in CI"
+}
