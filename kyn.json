@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dills122/kyn/releases/download/v0.1.1/kyn_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/dills122/kyn/releases/download/v0.1.2/kyn_0.1.2_windows_amd64.zip",
             "bin": [
                 "kyn.exe"
             ],
-            "hash": "256e7355a738a720754b729cc98728f344f6fda798fdfb2cd7a8be429b75c89b"
+            "hash": "9fcff00141eda46daab5064916f2d8cf8a47fdfd6fda21030e60e36d3d8f42d5"
         },
         "arm64": {
-            "url": "https://github.com/dills122/kyn/releases/download/v0.1.1/kyn_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/dills122/kyn/releases/download/v0.1.2/kyn_0.1.2_windows_arm64.zip",
             "bin": [
                 "kyn.exe"
             ],
-            "hash": "13d9acce4bd536bf719a320ef711a0a019cb72b27576c3c8c01f9869a7e284a0"
+            "hash": "792aec547b6d28071f334a7f9b956ba2c295770b6044f363ebdd751502bd3f84"
         }
     },
     "homepage": "https://github.com/dills122/kyn",
